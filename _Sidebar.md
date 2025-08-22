@@ -4,4 +4,4 @@
   - [[基础概念|基础概念]]  
   - [[工具使用|工具使用]]
 - **Cheatsheet**
-  - [[知识清单|Cheatsheet]]
+  - [[UI界面元素|Cheatsheet]]
