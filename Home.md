@@ -3,6 +3,7 @@ Welcome to the UX-Knowledge-Base wiki!
 
 - [基础概念](基础概念)
 - [工具使用](工具使用)
+- [Cheatsheet](Cheatsheet)
 
 
 ## 📖 使用说明
