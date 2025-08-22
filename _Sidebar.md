@@ -1,8 +1,7 @@
 - **首页**
-  - [[Home]]  # 链接到 Home.md
-- **教程**
-  - [[安装指南|Installation]]  # 显示为"安装指南"，链接到 Installation.md
-  - [[配置说明|Configuration]]
-- **API**
-  - [[核心接口|API-Core]]
-  - [[扩展功能|API-Extensions]]
+  - [[Home]] 
+- **内容**
+  - [[基础概念|基础概念]]  
+  - [[工具使用|工具使用]]
+- **Cheatsheet**
+  - [[UI界面元素|UI界面元素分类对照表]]
