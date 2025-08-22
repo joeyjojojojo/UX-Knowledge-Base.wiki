@@ -1,0 +1,8 @@
+- **首页**
+  - [[Home]]  # 链接到 Home.md
+- **教程**
+  - [[安装指南|Installation]]  # 显示为"安装指南"，链接到 Installation.md
+  - [[配置说明|Configuration]]
+- **API**
+  - [[核心接口|API-Core]]
+  - [[扩展功能|API-Extensions]]
