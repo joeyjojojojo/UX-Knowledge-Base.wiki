@@ -5,8 +5,7 @@
 | **1. 布局与结构（Layout & Structure）** | 栅格系统 | Grid System | 页面整体排版，保证对齐和响应式布局 |
 |  | 容器 / 区块 | Container / Section | 用于分组内容，形成视觉层级 |
 |  | 面板 / 折叠面板 | Panel / Accordion | 折叠或展开内容，节省空间 |
-|  | 分隔线 | Divider | 在内容之间提供清晰分割 |
-|  | 空白 / 间距 | Spacer | 保持呼吸感，避免界面拥挤 |
+|  | 分隔线 / 空白 / 间距 | Divider / Spacer | 在内容之间提供清晰分割，保持呼吸感 |
 | **2. 导航（Navigation）** | 顶部导航栏 | Top Navigation Bar | 页面主导航入口 |
 |  | 侧边栏 | Sidebar | 提供全局或分组导航 |
 |  | 标签页 | Tabs | 在同一层级内容间切换 |
